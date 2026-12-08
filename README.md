@@ -19,9 +19,18 @@ I'm an IT professional transitioning into cybersecurity, building on nearly five
 Security operations, identity and access, endpoint security, networking, Linux, SQL, and cloud. See [technical-skills.md](https://github.com/Pate1Dipesh/Pate1Dipesh/blob/58850bf757b225db35bed1c43e1b1fe631cadaae/technical-skills.md) for the full list.
  
 ## Featured Projects
- 
-Projects are organized by cybersecurity domain. Each one documents the objectives, method, tools, findings, recommendations, and evidence.
- 
+
+Each project is documented with the [standard template](../PROJECT-TEMPLATE.md): objectives, scenario, tools, method, findings, recommendations, and evidence.
+
+| Domain | Project | Status |
+|---|---|---|
+| Security Audits | [Security Audit: Small Business](01-security-audits/security-audit-small-business) | Planned |
+| Network Security | [Network Structure and Security Analysis](02-network-security/network-analysis) | Planned |
+| Linux Security | [Linux File Permissions](03-linux-security/linux-file-permissions) | Planned |
+| SQL Security | [SQL Security Investigation](04-sql-security/sql-security-investigation) | Planned |
+| Vulnerability Management | [Vulnerability Assessment: Small Business](05-vulnerability-management/vulnerability-assessment) | Planned |
+| Incident Response | [Incident Handler's Journal](06-incident-response/incident-handler-journal) | Planned |
+| Security Automation | [Log File Parsing and Analysis](07-security-automation/log-file-analysis) | Planned |
  
 <!--
 Add one row per finished project, with a link to its folder, for example:
@@ -31,20 +40,30 @@ Only add a row once the project README is finished.
  
 ## Repository Map
  
+```text
 cybersecurity-portfolio/
-├── README.md
-├── ABOUT.md
-├── PROJECT-TEMPLATE.md
+├── README.md                          Portfolio overview
+├── ABOUT.md                           Background and goals
+├── PROJECT-TEMPLATE.md                Standard template used for every project
 └── projects/
-    ├── README.md                         (index with status)
-    ├── 01-security-audits/security-audit-small-business/
-    ├── 02-network-security/network-analysis/
-    ├── 03-linux-security/linux-file-permissions/
-    ├── 04-sql-security/sql-security-investigation/
-    ├── 05-vulnerability-management/vulnerability-assessment/
-    ├── 06-incident-response/incident-handler-journal/
-    ├── 07-security-automation/log-file-analysis/
-    └── 08-enterprise-security-labs/hybrid-it-infrastructure-lab/
+    ├── README.md                      Project index and status
+    ├── 01-security-audits/
+    │   └── security-audit-small-business/
+    ├── 02-network-security/
+    │   └── network-analysis/
+    ├── 03-linux-security/
+    │   └── linux-file-permissions/
+    ├── 04-sql-security/
+    │   └── sql-security-investigation/
+    ├── 05-vulnerability-management/
+    │   └── vulnerability-assessment/
+    ├── 06-incident-response/
+    │   └── incident-handler-journal/
+    ├── 07-security-automation/
+    │   └── log-file-analysis/
+    └── 08-enterprise-security-labs/
+        └── hybrid-it-infrastructure-lab/
+```
  
 Folders appear here as projects are added.
  
