@@ -20,7 +20,7 @@ Security analyst, security operations, and identity security roles.
  
 ## Technical Skills
  
-Security operations, identity and access, endpoint security, networking, Linux, SQL, and cloud. See [technical-skills.md](01-professional-profile/technical-skills.md) for the full list.
+Security operations, identity and access, endpoint security, networking, Linux, SQL, and cloud. See [technical-skills.md]([01-professional-profile/technical-skills.md](https://github.com/Pate1Dipesh/Pate1Dipesh/blob/58850bf757b225db35bed1c43e1b1fe631cadaae/technical-skills.md)) for the full list.
  
 ## Featured Projects
  
