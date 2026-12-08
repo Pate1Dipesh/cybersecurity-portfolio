@@ -2,12 +2,8 @@
  
 Welcome to my cybersecurity portfolio.
  
-I'm an IT professional moving into cybersecurity, building on nearly five years in endpoint management, identity and access, and systems administration across hybrid Microsoft environments. This repository documents my hands-on cybersecurity work: security assessments, investigations, and labs, each written up with the scenario, method, findings, and recommendations.
- 
-## Career Focus
- 
-Security analyst, security operations, and identity security roles.
- 
+I'm an IT professional transitioning into cybersecurity, building on nearly five years of experience in endpoint management, identity and access, and systems administration across hybrid Microsoft environments. This repository documents my hands-on cybersecurity work: security assessments, investigations, and labs, each written up with the scenario, method, findings, and recommendations.
+  
 ## Areas of Focus
  
 - Security Operations and Incident Response
@@ -26,9 +22,6 @@ Security operations, identity and access, endpoint security, networking, Linux, 
  
 Projects are organized by cybersecurity domain. Each one documents the objectives, method, tools, findings, recommendations, and evidence.
  
-| Domain | Project | Tools | Status |
-|---|---|---|---|
-| Enterprise Labs | Hybrid IT Infrastructure Lab | Active Directory, Entra ID, Intune, PKI, Veeam | Complete |
  
 <!--
 Add one row per finished project, with a link to its folder, for example:
@@ -38,15 +31,20 @@ Only add a row once the project README is finished.
  
 ## Repository Map
  
-- 01-professional-profile: professional statement and technical skills
-- 02-security-audits
-- 03-network-security
-- 04-linux-security
-- 05-sql-security
-- 06-vulnerability-management
-- 07-incident-response
-- 08-security-automation
-- 09-enterprise-security-labs
+cybersecurity-portfolio/
+├── README.md
+├── ABOUT.md
+├── PROJECT-TEMPLATE.md
+└── projects/
+    ├── README.md                         (index with status)
+    ├── 01-security-audits/security-audit-small-business/
+    ├── 02-network-security/network-analysis/
+    ├── 03-linux-security/linux-file-permissions/
+    ├── 04-sql-security/sql-security-investigation/
+    ├── 05-vulnerability-management/vulnerability-assessment/
+    ├── 06-incident-response/incident-handler-journal/
+    ├── 07-security-automation/log-file-analysis/
+    └── 08-enterprise-security-labs/hybrid-it-infrastructure-lab/
  
 Folders appear here as projects are added.
  
@@ -60,10 +58,6 @@ Folders appear here as projects are added.
 - Microsoft 365 Certified: Fundamentals (MS-900)
  
 In progress: Google Cybersecurity Certificate
- 
-## Enterprise IT and Security Labs
- 
-Hands-on enterprise infrastructure work covering Microsoft 365, Active Directory, Microsoft Entra ID, Intune, endpoint security, and identity management. The full lab is documented in its own repository: [Hybrid IT Infrastructure Lab](https://github.com/Pate1Dipesh/Hybrid-IT-Infrastructure-Lab-Enterprise-Level-Simulation).
  
 ## Contact
  
