@@ -1,76 +1,145 @@
-# Project Title
+# Security Audit: Botium Toys
 
 ## 1. Project Overview
 
-Briefly explain what the project is about and what you investigated or implemented.
+This project involved conducting a security audit of Botium Toys, a fictional small business. The purpose was to review the company's existing security controls and compliance practices, identify gaps, and recommend improvements to strengthen its overall security posture.
 
-## 2. Project Objectives
+## 2. Scope
 
-- Objective 1
-- Objective 2
-- Objective 3
+The audit covered the company's overall security program, including:
 
-## 3. Scenario / Business Context
+- On-premises equipment and employee devices.
+- Internal network and internet access.
+- Business systems, software, and services.
+- Customer information and data storage.
+- Storefront products and warehouse assets.
+- Legacy systems requiring manual monitoring and maintenance.
 
-Explain the real-world business problem or security scenario. If it came from coursework, say so plainly.
+## 3. Project Objectives
 
-## 4. Environment and Tools
+- Review the assets managed by the IT department.
+- Assess existing security controls.
+- Evaluate compliance with relevant security best practices.
+- Identify weaknesses that could expose business and customer information.
+- Provide recommendations to improve security and reduce potential risks.
 
-- Operating System:
-- Tools:
-- Technologies:
-- Environment:
+## 4. Risk Assessment
 
-## 5. Methodology
+The overall risk score provided for Botium Toys was **8 out of 10**, indicating a fairly high level of risk.
 
-Explain the process you followed, step by step.
+The main concerns identified during the assessment included:
 
-## 6. Implementation / Analysis
+- All employees had access to internally stored data, including potentially sensitive customer information.
+- Credit card information was not encrypted.
+- Least privilege and separation of duties were not implemented.
+- No intrusion detection system was installed.
+- Disaster recovery plans and backups were not in place.
+- Password requirements were basic, with no centralized password management system.
+- Legacy systems lacked a regular maintenance schedule and clearly defined intervention procedures.
 
-Document the actual technical work you performed.
+The assessment also identified existing security measures, including firewall protection, antivirus software, data integrity controls, and physical security measures.
 
-## 7. Findings and Observations
+## 5. Controls Assessment
 
-Explain what you discovered. Use a table when there are several findings:
+I reviewed the existing security controls and determined whether each control was currently implemented based on the information provided in the assessment.
 
-| Finding | Risk | Evidence |
-|---|---|---|
-| | | |
+### Controls Currently in Place
 
-## 8. Security Risks Identified
+- Firewall
+- Antivirus software
+- Locks at offices, storefront, and warehouse
+- CCTV surveillance
+- Fire detection and prevention systems
 
-Document the relevant vulnerabilities, weaknesses, or risks.
+### Controls Requiring Implementation or Improvement
 
-## 9. Recommendations
+- Least privilege
+- Disaster recovery plans
+- Stronger password policies
+- Separation of duties
+- Intrusion detection system (IDS)
+- Regular data backups
+- Scheduled legacy system monitoring and maintenance
+- Data encryption
+- Centralized password management system
 
-Explain how the identified issues could be addressed, ranked by priority.
+## 6. Compliance Assessment
 
-## 10. Evidence and Screenshots
+I reviewed the compliance best practices associated with PCI DSS, GDPR, and SOC 1/SOC 2.
 
-Include relevant screenshots, diagrams, and supporting documents, each with a one-line explanation. Use descriptive names such as `linux-permission-verification.png` and keep files in an `evidence/` folder.
+### Payment Card Industry Data Security Standard (PCI DSS)
 
-## 11. Skills Demonstrated
+The assessment identified gaps in protecting customer payment information.
 
-- Technical skill 1
-- Technical skill 2
-- Security skill 3
+Key areas requiring improvement:
 
-## 12. Key Learnings
+- Restrict access to credit card information to authorized employees.
+- Secure the storage, processing, and transmission of payment information.
+- Implement encryption to protect sensitive payment data.
+- Improve password management policies and practices.
 
-Explain what you learned and how it applies to real-world environments.
+### General Data Protection Regulation (GDPR)
 
-## 13. Limitations
+The assessment identified concerns regarding the protection and management of EU customer information.
 
-Mention any limitations, assumptions, or areas for further investigation.
+Existing practices included a breach notification plan and established privacy policies, procedures, and processes.
 
-## Disclaimer
+Areas requiring improvement:
 
-This project was completed in a controlled learning environment. All information is sanitized and contains no confidential data.
+- Protect EU customer information through appropriate security controls.
+- Properly classify and manage customer data.
 
-<!--
-Rules for every project:
-- Do not force every section into every project. Delete the ones that do not fit.
-- Never upload passwords, API keys, tokens, private keys, personal information, or confidential employer data.
-- Never copy graded quiz answers or course material word for word. Write your own analysis.
-- Explain every screenshot. Do not upload screenshots without context.
--->
+### System and Organization Controls (SOC 1 and SOC 2)
+
+The assessment identified weaknesses in access management and the protection of sensitive information.
+
+Key areas requiring improvement:
+
+- Establish appropriate user access policies.
+- Protect personally identifiable information (PII) and sensitive personally identifiable information (SPII).
+- Restrict access to sensitive data to authorized individuals.
+
+Data integrity controls were identified as an existing strength.
+
+## 7. Recommendations
+
+Based on the assessment, I recommended implementing or improving the following security controls:
+
+1. **Least Privilege:** Restrict employee access to only the information and systems required for their job responsibilities.
+
+2. **Disaster Recovery and Backups:** Establish disaster recovery plans and regular backups to support business continuity and data recovery.
+
+3. **Password Policies:** Strengthen password requirements. The assessment recommendation was to increase the minimum password length from 8 to 16 characters and include special characters.
+
+4. **Separation of Duties:** Divide responsibilities to reduce unauthorized access and potential misuse of sensitive business information.
+
+5. **Intrusion Detection System:** Implement an IDS to monitor network and system activity for suspicious behaviour.
+
+6. **Legacy System Management:** Establish regular monitoring and maintenance schedules for legacy systems.
+
+7. **Encryption:** Implement encryption to protect sensitive customer information, particularly payment card data.
+
+8. **Password Management:** Introduce a centralized password management system to support stronger password practices.
+
+9. **Access Management:** Implement appropriate security groups and access restrictions to ensure that only authorized employees can access sensitive information.
+
+## 8. Key Learnings
+
+Through this project, I gained practical experience in reviewing an organization's security controls, identifying weaknesses, and evaluating compliance-related security practices.
+
+I also developed a better understanding of how access management, encryption, password policies, disaster recovery, and data protection contribute to an organization's overall security posture.
+
+## 9. Skills Demonstrated
+
+- Security auditing
+- Risk assessment
+- Security controls assessment
+- Access control and least privilege
+- Data protection and encryption concepts
+- PCI DSS, GDPR, and SOC compliance awareness
+- Security recommendations and documentation
+- Business continuity considerations
+
+## 10. Project Disclaimer
+
+This project was completed as part of the Google Cybersecurity Certificate program using the Botium Toys fictional business scenario. The assessment and recommendations are based on the information provided in the course materials.
