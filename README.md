@@ -43,7 +43,6 @@ Only add a row once the project README is finished.
 ```text
 cybersecurity-portfolio/
 ├── README.md                          Portfolio overview
-├── ABOUT.md                           Background and goals
 ├── PROJECT-TEMPLATE.md                Standard template used for every project
 └── projects/
     ├── README.md                      Project index and status
