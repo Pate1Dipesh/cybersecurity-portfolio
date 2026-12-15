@@ -47,21 +47,12 @@ cybersecurity-portfolio/
 └── projects/
     ├── README.md                      Project index and status
     ├── 01-security-audits/
-    │   └── security-audit-small-business/
-    ├── 02-network-security/
-    │   └── network-analysis/
-    ├── 03-linux-security/
-    │   └── linux-file-permissions/
-    ├── 04-sql-security/
-    │   └── sql-security-investigation/
-    ├── 05-vulnerability-management/
-    │   └── vulnerability-assessment/
-    ├── 06-incident-response/
-    │   └── incident-handler-journal/
-    ├── 07-security-automation/
-    │   └── log-file-analysis/
-    └── 08-enterprise-security-labs/
-        └── hybrid-it-infrastructure-lab/
+    ├── 02-use-the-NIST-cybersecurity-framework-to-respond-to-a-security-incident/
+    ├── 03-linux-file-permissions/
+    ├── 04-sql-security-investigation/
+    ├── 05-vulnerability-assessment/
+    ├── 06-incident-handler-journal/
+    └── 07-security-automation-log-file-analysis/
 ```
  
 Folders appear here as projects are added.
