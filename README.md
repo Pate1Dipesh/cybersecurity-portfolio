@@ -24,9 +24,9 @@ Each project is documented with the [standard template](../PROJECT-TEMPLATE.md):
 
 | Domain | Project | Status |
 |---|---|---|
-| Security Audits | [Security Audit: Small Business](01-security-audits/security-audit-small-business) | Planned |
-| Network Security | [Network Structure and Security Analysis](02-network-security/network-analysis) | Planned |
-| Linux Security | [Linux File Permissions](03-linux-security/linux-file-permissions) | Planned |
+| Security Audits | [Security Audit: Small Business](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/14629b9c1867e76699a1a1b6bd3b4d6458ba77fe/Projects/01-security-auditsv) | Planned |
+| Network Security | [Network Structure and Security Analysis](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/14629b9c1867e76699a1a1b6bd3b4d6458ba77fe/Projects/02-use-the-NIST-cybersecurity-framework-to-respond-to-a-security-incident) | Planned |
+| Linux Security | [Linux File Permissions](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/14629b9c1867e76699a1a1b6bd3b4d6458ba77fe/Projects/03-linux-file-permissions) | Planned |
 | SQL Security | [SQL Security Investigation](04-sql-security/sql-security-investigation) | Planned |
 | Vulnerability Management | [Vulnerability Assessment: Small Business](05-vulnerability-management/vulnerability-assessment) | Planned |
 | Incident Response | [Incident Handler's Journal](06-incident-response/incident-handler-journal) | Planned |
