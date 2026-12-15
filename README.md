@@ -24,7 +24,7 @@ Each project is documented with the [standard template](../PROJECT-TEMPLATE.md):
 
 | Domain | Project | Status |
 |---|---|---|
-| Security Audits | [Security Audit: Small Business](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/14629b9c1867e76699a1a1b6bd3b4d6458ba77fe/Projects/01-security-auditsv) | Planned |
+| Security Audits | [Security Audit: Small Business](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/38bfaf69164f5161f4e48f80a2f334c6c40be752/Projects/01-security-audits) | Planned |
 | Network Security | [Network Structure and Security Analysis](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/14629b9c1867e76699a1a1b6bd3b4d6458ba77fe/Projects/02-use-the-NIST-cybersecurity-framework-to-respond-to-a-security-incident) | Planned |
 | Linux Security | [Linux File Permissions](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/14629b9c1867e76699a1a1b6bd3b4d6458ba77fe/Projects/03-linux-file-permissions) | Planned |
 | SQL Security | [SQL Security Investigation](04-sql-security/sql-security-investigation) | Planned |
