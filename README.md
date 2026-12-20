@@ -28,7 +28,7 @@ Each project is documented with the [standard template](../PROJECT-TEMPLATE.md):
 | Network Security | [Network Structure and Security Analysis](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/14629b9c1867e76699a1a1b6bd3b4d6458ba77fe/Projects/02-use-the-NIST-cybersecurity-framework-to-respond-to-a-security-incident) | Completed |
 | Linux Security | [Linux File Permissions](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/14629b9c1867e76699a1a1b6bd3b4d6458ba77fe/Projects/03-linux-file-permissions) | Completed |
 | SQL Security | [SQL Security Investigation](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/8aea068a02197ea1c6ab7c72886e14c2666f56b2/Projects/04-sql-security-investigation) | Completed |
-| Vulnerability Management | [Vulnerability Assessment: Small Business](05-vulnerability-management/vulnerability-assessment) | Planned |
+| Vulnerability Management | [Vulnerability Assessment: Small Business](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/7e91f63113e493bd2ca0eac787e26285f63e8716/Projects/05-vulnerability-assessment) | Completed |
 | Incident Response | [Incident Handler's Journal](06-incident-response/incident-handler-journal) | Planned |
 | Security Automation using Python | [Log File Parsing and Analysis](https://github.com/Pate1Dipesh/cybersecurity-portfolio/tree/6ae5baae153cc3648a550578345a72ccbcd68e7e/Projects/07-security-automation-log-file-analysis-usinf-Python) | Completed |
  
